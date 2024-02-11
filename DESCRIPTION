@@ -1,0 +1,16 @@
+Package: sanketphonetictranslator
+Title: Phonetic Transliteration between Hindi and English
+Version: 0.0.0.9000
+Authors@R: person(given = "Sanket", family = "Gharat", email = "sanketgharat234@gmail.com", role = c("aut", "cre"), comment = c(ORCID = "0009-0008-8794-486X"))
+Description: This R package is designed to facilitate phonetic transliteration between different languages, with a focus on Hindi and English. It provides functions to convert text between Hindi and English datasets. Whether you're working with multilingual data or need to convert datasets for analysis or presentation purposes, SanketPhoneticTranslator offers a simple and efficient solution. Harness the power of phonetic transliteration in your R projects with this versatile package.
+License: AGPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Imports:
+    Rcpp,
+    stringi,
+    stringr
+Type: Package
+Depends: 
+    R (>= 2.10)
